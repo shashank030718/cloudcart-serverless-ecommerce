@@ -1,0 +1,27 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and credentials
+.env
+.env.*
+.aws/
+
+# Deployment packages
+*.zip
+producer-package/
+consumer-package/
+
+# Generated test responses and personal recovery data
+consumer-test.json
+lambda-response.json
+producer-response.json
+recovery-order.json
+
+# Local editor configuration
+.vscode/

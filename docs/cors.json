@@ -1,0 +1,14 @@
+
+{
+    "AllowOrigins": [
+        "http://localhost:5500"
+    ],
+    "AllowMethods": [
+        "POST",
+        "OPTIONS"
+    ],
+    "AllowHeaders": [
+        "content-type"
+    ],
+    "MaxAge": 300
+}
